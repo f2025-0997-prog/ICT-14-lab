@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e38282;
+}
+
+/* Navbar */
+nav {
+    background-color: #88e779;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    background-color: #ff6600;
+    border-radius: 5px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background-color: #ff6600;
+    color: white;
+}
+
+/* Media */
+.media {
+    text-align: center;
+    padding: 20px;
+}
+
+.media img {
+    width: 80%;
+    max-width: 600px;
+}
+
+/* Table */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #ff6600;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color:#8466d6;
+}
+
+/* Form */
+.form-section {
+    width: 300px;
+    margin: 30px auto;
+}
+
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+form button {
+    background-color: #ff6600;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Map */
+.map iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #ff6600;
+    text-decoration: none;
+}
